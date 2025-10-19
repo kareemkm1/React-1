@@ -1,5 +1,7 @@
 import React from 'react'
-
+import img1 from '../../assets/poert1.png'
+import img2 from '../../assets/port2.png'
+import img3 from '../../assets/port3.png'
 export default function Portfolio() {
   return (
     <>
@@ -15,37 +17,37 @@ export default function Portfolio() {
         <div className="row g-4 py-5">
           <div className="col-md-4">
             <div className='position-relative imgHover'>
-              <img className='  w-100 rounded-4' src="img/poert1.png" alt="img" />
+              <img className='  w-100 rounded-4' src={img1} alt="img" />
               <div className='layout text-white'><i class="fa-solid fa-plus fa-5x"></i></div>
               </div>
           </div>
           <div className="col-md-4">
             <div className='position-relative imgHover'>
-              <img className='  w-100 rounded-4' src="img/port2.png" alt="img" />
+              <img className='  w-100 rounded-4' src={img2} alt="img" />
               <div className='layout text-white  '><i class="fa-solid fa-plus fa-5x"></i></div>
               </div>
           </div>
           <div className="col-md-4">
             <div className='position-relative imgHover'>
-              <img className='  w-100 rounded-4' src="img/port3.png" alt="img" />
+              <img className='  w-100 rounded-4' src={img3} alt="img" />
               <div className='layout text-white  '><i class="fa-solid fa-plus fa-5x"></i></div>
               </div>
           </div>
           <div className="col-md-4">
             <div className='position-relative imgHover'>
-              <img className='  w-100 rounded-4' src="src/assets/poert1.png" alt="img" />
+              <img className='  w-100 rounded-4' src={img1} alt="img" />
               <div className='layout text-white  '><i class="fa-solid fa-plus fa-5x"></i></div>
               </div>
           </div>
           <div className="col-md-4">
             <div className='position-relative imgHover'>
-              <img className='  w-100 rounded-4' src="src/assets/port2.png" alt="img" />
+              <img className='  w-100 rounded-4' src={img2} alt="img" />
               <div className='layout text-white  '><i class="fa-solid fa-plus fa-5x"></i></div>
               </div>
           </div>
           <div className="col-md-4">
             <div className='position-relative imgHover'>
-              <img className='  w-100 rounded-4' src="src/assets/port3.png" alt="img" />
+              <img className='  w-100 rounded-4' src={img3} alt="img" />
               <div className='layout text-white  '><i class="fa-solid fa-plus fa-5x"></i></div>
               </div>
           </div>
